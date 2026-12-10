@@ -2,29 +2,33 @@
 
 ## MedCore
 
-已经上线的官网应用。
+已经上线的官网和完整工程。
 
-https://getmedcore.com
+- 官网：https://getmedcore.com
+- 工程和网站源码：https://github.com/hjbn8jm286-jpg/medcore
 
-Mac 2.0.0（306）、Windows 2.0.0（239）、Linux 1.0.0（304）。下载中心：https://getmedcore.com/zh/download
-
-## JUNXORA
-
-https://github.com/hjbn8jm286-jpg/junxora
+Mac 2.0.0（306）、Windows 2.0.0（239）、Linux 1.0.0（304）。
 
 ## 自研系统 JUNXIS
 
 https://github.com/hjbn8jm286-jpg/veltrix-native
 
+## Evolutio Core
+
+https://github.com/hjbn8jm286-jpg/veltrix-evolutio-core
+
 ## AURUM IV
 
 https://github.com/hjbn8jm286-jpg/veltrix-aurum-master
+
+## JUNXORA
+
+https://github.com/hjbn8jm286-jpg/junxora
 
 ## 其他成型作品
 
 - Puritas: https://github.com/hjbn8jm286-jpg/veltrix-puritas
 - Forge: https://github.com/hjbn8jm286-jpg/veltrix-forge
-- Evolutio: https://github.com/hjbn8jm286-jpg/veltrix-evolutio-core
 - Application Fabric: https://github.com/hjbn8jm286-jpg/veltrix-application-fabric
 - Prisma: https://github.com/hjbn8jm286-jpg/veltrix-prisma
 - ScreenLens: https://github.com/hjbn8jm286-jpg/veltrix-screenlens
