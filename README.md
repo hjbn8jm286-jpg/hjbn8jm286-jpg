@@ -1,16 +1,18 @@
 # 梓豪 党
 
-Formed works. The three entry points are JUNXORA, the self-developed system, and AURUM IV.
+## MedCore
+
+已经上线的官网应用。
+
+https://getmedcore.com
+
+Mac 2.0.0（306）、Windows 2.0.0（239）、Linux 1.0.0（304）。下载中心：https://getmedcore.com/zh/download
 
 ## JUNXORA
-
-Mail product.
 
 https://github.com/hjbn8jm286-jpg/junxora
 
 ## 自研系统 JUNXIS
-
-Self-developed system.
 
 https://github.com/hjbn8jm286-jpg/veltrix-native
 
@@ -18,7 +20,7 @@ https://github.com/hjbn8jm286-jpg/veltrix-native
 
 https://github.com/hjbn8jm286-jpg/veltrix-aurum-master
 
-## Other formed works
+## 其他成型作品
 
 - Puritas: https://github.com/hjbn8jm286-jpg/veltrix-puritas
 - Forge: https://github.com/hjbn8jm286-jpg/veltrix-forge
@@ -29,5 +31,3 @@ https://github.com/hjbn8jm286-jpg/veltrix-aurum-master
 - Universal Congress: https://github.com/hjbn8jm286-jpg/veltrix-universal-congress
 - Universalis: https://github.com/hjbn8jm286-jpg/veltrix-universalis
 - Foedus: https://github.com/hjbn8jm286-jpg/veltrix-foedus
-
-These repositories are public source trees. They are not a production clearance.
